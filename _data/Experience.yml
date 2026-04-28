@@ -2,21 +2,21 @@ subject: Experiences
 listing-order: 2
 icon: "/assets/img/briefcase.svg"
 contents:
-  - title: Nanosoft
-    role: Project Manager
+  - title: Freelance
+    role: Senior Software Engineer
     description:
       - Led development of a new chatbot software utilizing large language model
       - Co-designer of '*Kopilot*' and '*Gemmini*'
     date: Jan. 2024 - Ongoing
-  - title: Amazone
+  - title: Raisin Gmbh
     role: Senior Software Engineer
     description: 
-      - Built a Java microservice, database schema to manage customer accounts
-      - Enhanced internal pipelines to query real-time data from client devices
-    date: Apr. 2016 - Dec. 2018
-  - title: Pacebook
-    role: Software Engineer Intern
+      - Maintain & extend REST APIs in a microservices environment
+      - Containerize and migrate existing services to the AWS cloud
+    date: Jan. 2022 - Dec. 2023
+  - title: Bigpoint Gmbh
+    role: Senior Java Developer
     description: 
-      - Designed the dynamic website using React for data visualization
-      - Integrated '*Yolo*' to boost the accuracy of the object detection
-    date: Jul. 2013 - Sep. 2013
+      - Implement new game features and fix live game server bugs
+      - Migrate existing services to the cloud environment
+    date: Feb. 2019 - Aug. 2021
